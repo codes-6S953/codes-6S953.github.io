@@ -61,6 +61,8 @@ Use a row beginning with `MODULE` to add a section divider. Separate multiple li
 
 Problem set writeups do not need to be submitted. If none of the available presentation slots work for you, please [email Rohan](mailto:rohan_g@mit.edu) to arrange another time.
 
+**Project presentations:** [Schedule a project presentation](https://calendar.app.google/9ckTLGWGgNX12TKA7) for December 7 or 9.
+
 | Problem set | Released | Due | Solution presentation scheduling |
 | --- | --- | --- | --- |
 | [Problem set 1](files/pset1-6S953.pdf) | September 23, 2026 | October 7, 6:00 PM | [Schedule a presentation](https://calendar.app.google/JqpxJ5gup3zpYtvm7) |
